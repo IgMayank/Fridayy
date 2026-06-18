@@ -1,0 +1,61 @@
+# Virtual Environment
+env/
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment Variables
+.env
+
+# Audio Files
+audio/*.wav
+audio/*.mp3
+audio/*.ogg
+
+# TTS Outputs
+response.wav
+output.wav
+
+# Models / Voices
+voices/*.onnx
+voices/*.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Credentials
+credentials.json
+token.json
+client_secret.json
+
+# LangGraph / LangChain
+.langgraph/
+checkpoints/
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# Temporary Files
+temp/
+tmp/
+
+# Cache
+.cache/
